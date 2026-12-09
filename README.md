@@ -37,10 +37,10 @@
 ### 🌤️ &nbsp;Weather &nbsp;·&nbsp; 天气
 
 <!-- WEATHER-START -->
-| 🌤️ | **Severe smog** | 🌡️ `-4°C` &nbsp;*(feels -8°C)* |
+| 🌤️ | **Smoke** | 🌡️ `-5°C` &nbsp;*(feels -9°C)* |
 |:---:|:---|:---|
 | 💧 Humidity | `48%` | 📍 Beijing, China |
-| 💨 Wind | `4 km/h ENE` | 🕐 `2026-12-08 17:20 UTC` |
+| 💨 Wind | `4 km/h ENE` | 🕐 `2026-12-09 02:58 UTC` |
 
 *Auto-updated every 3 hours via GitHub Actions*
 <!-- WEATHER-END -->
