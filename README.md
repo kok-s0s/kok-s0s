@@ -37,10 +37,10 @@
 ### 🌤️ &nbsp;Weather &nbsp;·&nbsp; 天气
 
 <!-- WEATHER-START -->
-| 🌧️ | **Light freezing rain** | 🌡️ `-4°C` &nbsp;*(feels -8°C)* |
+| 🌫️ | **Smoky haze** | 🌡️ `-1°C` &nbsp;*(feels -4°C)* |
 |:---:|:---|:---|
 | 💧 Humidity | `58%` | 📍 Beijing, China |
-| 💨 Wind | `4 km/h NE` | 🕐 `2026-12-24 00:58 UTC` |
+| 💨 Wind | `4 km/h NE` | 🕐 `2026-12-24 09:34 UTC` |
 
 *Auto-updated every 3 hours via GitHub Actions*
 <!-- WEATHER-END -->
