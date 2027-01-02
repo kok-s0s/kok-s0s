@@ -37,10 +37,10 @@
 ### 🌤️ &nbsp;Weather &nbsp;·&nbsp; 天气
 
 <!-- WEATHER-START -->
-| 🌤️ | **Smoke** | 🌡️ `-4°C` &nbsp;*(feels -9°C)* |
+| 🌤️ | **Smoke** | 🌡️ `-6°C` &nbsp;*(feels -10°C)* |
 |:---:|:---|:---|
-| 💧 Humidity | `28%` | 📍 Beijing, China |
-| 💨 Wind | `12 km/h NW` | 🕐 `2027-01-01 19:10 UTC` |
+| 💧 Humidity | `33%` | 📍 Beijing, China |
+| 💨 Wind | `10 km/h WNW` | 🕐 `2027-01-02 01:44 UTC` |
 
 *Auto-updated every 3 hours via GitHub Actions*
 <!-- WEATHER-END -->
